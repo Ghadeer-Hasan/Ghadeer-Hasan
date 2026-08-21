@@ -19,9 +19,8 @@ I'm a third year computer science student interested in software development, ar
 * Artificial Intelligence
 
 ### 📬Contact with me:
-*- [LinkedIn](https://www.linkedin.com/in/ghadeer-hasan-al-butainy-8134b7336?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
-
-*- [Email](mailto:ghdeerh09@gmail.com)   
+* [LinkedIn](https://www.linkedin.com/in/ghadeer-hasan-al-butainy-8134b7336?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
+* [Email](mailto:ghdeerh09@gmail.com)   
 <!--
 **Ghadeer-Hasan/Ghadeer-Hasan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
