@@ -8,10 +8,10 @@ I'm a third year computer science student interested in software development, ar
 * Front-end development
 
 ### 📚Academic projects:
-* Train Schedule and Reservation Management System - JavaScript, HTML, CSS, Local Storage
+* Train Schedule and Reservation Management System (Team project) - JavaScript, HTML, CSS, Local Storage
   - Developed a front-end web application for managing train schedules and reservations
   - Used Local Storage to store and retrieve application data
-* ATM Banknote Dispensing Optimization - Java, Algorithms
+* ATM Banknote Dispensing Optimization (Team project) - Java, Algorithms
   - Developed an algorithm to determine an efficient combination of banknotes for ATM cash withdrawals
   - Applied algorithmic problem solving techniques to minimize the number of banknotes dispensed
 
