@@ -1,13 +1,13 @@
-## Hi, I'm Ghadeer Hasan Al-butainy 👋
+### Hi, I'm Ghadeer Hasan Al-butainy 👋
 I'm a third year computer science student interested in software development, artificial intelligence, and data analytics
 
-## Technical skills:
+### 🖥Technical skills:
 * Java
 * OOP
 * Data Structure
 * Front-end development
 
-## Academic projects:
+### 📚Academic projects:
 * Train Schedule and Reservation Management System - JavaScript, HTML, CSS, Local Storage
   - Developed a front-end web application for managing train schedules and reservations
   - Used Local Storage to store and retrieve application data
@@ -15,11 +15,12 @@ I'm a third year computer science student interested in software development, ar
   - Developed an algorithm to determine an efficient combination of banknotes for ATM cash withdrawals
   - Applied algorithmic problem solving techniques to minimize the number of banknotes dispensed
 
-## Currently learning:
+### 🌱Currently learning:
 * Artificial Intelligence
 
-## 📬 Contact with me:
+### 📬Contact with me:
 *- [LinkedIn](https://www.linkedin.com/in/ghadeer-hasan-al-butainy-8134b7336?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
+
 *- [Email](mailto:ghdeerh09@gmail.com)   
 <!--
 **Ghadeer-Hasan/Ghadeer-Hasan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
